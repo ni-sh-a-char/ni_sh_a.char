@@ -1,26 +1,26 @@
 {
  "ni_sh_a.char": {
-  "sig": "2026-12-06T13:29:27Z|Website for the organization|openai/gpt-oss-120b",
-  "tagline": "Static org website with AI‑generated repo summaries",
-  "what": "A pure‑static site that lists every public repository in the ni_sh_a.char organization and shows AI‑written breakdowns of each project. It consists of plain HTML, CSS and JavaScript with no framework, build step, or bundler, and runs directly from GitHub Pages. The page loads a snapshot from data/repos.json and optionally fetches fresh data from the GitHub API.",
-  "why": "Maintaining an up‑to‑date catalog of an organization’s repos is tedious; this site automates the listing and adds concise AI‑generated descriptions to help visitors quickly understand each project. It is aimed at developers, contributors, and anyone interested in the organization’s work without having to browse GitHub manually.",
-  "when": "Use it whenever you need an overview of the organization’s public repositories, such as onboarding new contributors or showcasing projects on the web. The site is production‑ready and updates daily via a GitHub Actions workflow, with a cached fallback for offline or rate‑limited scenarios. You can also run it locally for testing by serving the files over HTTP.",
+  "sig": "2026-12-07T15:19:41Z|Website for the organization|openai/gpt-oss-120b",
+  "tagline": "Static site auto‑listing org repos with AI‑written summaries",
+  "what": "A pure‑HTML/CSS/JavaScript website hosted on GitHub Pages that shows every public repository in the ni_sh_a.char organization. It loads a pre‑generated data/repos.json snapshot and, if possible, makes a single unauthenticated GitHub API request to pull any newer repos. The page displays AI‑crafted descriptions, purposes and usage notes for each repository.",
+  "why": "Maintaining a manual list of projects quickly becomes outdated; this site keeps the overview fresh automatically. It helps developers, contributors, and visitors understand what each repo does without digging through raw GitHub pages. The solution is aimed at the organization’s community and anyone browsing its public work.",
+  "when": "Use it whenever you need a quick, up‑to‑date catalog of the org’s public repos—e.g., onboarding new contributors or showcasing work. The site is production‑ready and refreshed daily by a GitHub Actions workflow that regenerates the JSON and calls a free LLM for summaries. It degrades gracefully to the cached snapshot when the API is rate‑limited or the user is offline.",
   "stack": [
    "JavaScript",
    "HTML",
    "CSS",
    "GitHub Pages",
    "GitHub Actions",
-   "AI summarization"
+   "LLM (Groq/OpenRouter)"
   ],
   "highlights": [
-   "No build step or bundler – pure static files",
-   "Daily GitHub Action regenerates data/repos.json",
-   "AI‑generated summaries via free LLM (Groq/OpenRouter)",
-   "Offline fallback uses cached snapshot if API call fails"
+   "Zero‑build static site served directly from GitHub Pages",
+   "AI‑generated repo summaries refreshed daily via GitHub Actions",
+   "Falls back to cached JSON if GitHub API is rate‑limited or offline",
+   "Automatically filters out internal repos (monsterrr‑*, .github)"
   ],
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-07T15:19:38.468Z"
+  "at": "2026-12-08T15:29:37.139Z"
  },
  "WebWeaveX": {
   "sig": "2026-08-17T09:39:41Z|Deterministic runtime cognition infrastructure for humans and AI agents — the same input yields the same SHA-256 across Python, JavaScript, Dart, Java and Kotlin.|openai/gpt-oss-120b",
