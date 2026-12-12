@@ -1,10 +1,10 @@
 {
  "ni_sh_a.char": {
-  "sig": "2026-12-10T19:40:49Z|Website for the organization|openai/gpt-oss-120b",
-  "tagline": "Live AI‑generated catalog of the ni_sh_a.char organization",
-  "what": "ni_sh_a.char is a static website hosted on GitHub Pages that lists every public repository in the organisation. It displays AI‑written summaries for each repo, pulling data from a generated JSON file and optionally a live GitHub API request.",
-  "why": "It helps visitors quickly understand what each project does, why it exists, and when to use it, without needing to read each repo’s README. The site is aimed at developers, contributors, and anyone interested in the organisation’s work.",
-  "when": "Use it when you need an overview of the organisation’s public projects, especially from a browser without cloning repos. The site is production‑ready, automatically refreshed daily via GitHub Actions, and updates in real time when new repos appear.",
+  "sig": "2026-12-11T20:52:04Z|Website for the organization|openai/gpt-oss-120b",
+  "tagline": "Static site auto‑listing org repos with AI‑generated summaries",
+  "what": "The project is the public website for the ni_sh_a.char organization. It shows every public repository in the org, presenting an AI‑written breakdown of each project. The site consists of plain HTML, CSS and JavaScript and loads data from a generated JSON file and the GitHub API.",
+  "why": "It gives visitors a single, easy‑to‑browse overview of the organization’s work, saving them from manually searching GitHub. The AI summaries explain what each repo does, why it exists and when to use it, which is useful for developers, contributors, and potential collaborators.",
+  "when": "Use it when you need a quick, up‑to‑date snapshot of all ni_sh_a.char projects without digging through individual repos. The site is live on GitHub Pages and refreshed daily via a GitHub Actions workflow that regenerates the data and calls an LLM. It works offline with the last cached snapshot.",
   "stack": [
    "JavaScript",
    "HTML",
@@ -14,13 +14,13 @@
    "LLM"
   ],
   "highlights": [
-   "Static HTML/CSS/JS, no build step or bundler",
-   "Daily GitHub Action regenerates data/repos.json",
-   "AI-generated summaries using a free LLM",
-   "Live updates via unauthenticated GitHub API call"
+   "No build step – pure static files",
+   "Auto‑updates repo list via GitHub API",
+   "Daily AI‑generated summaries using a free LLM",
+   "Works offline with cached snapshot"
   ],
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-11T20:52:01.868Z"
+  "at": "2026-12-12T19:39:02.598Z"
  },
  "WebWeaveX": {
   "sig": "2026-08-17T09:39:41Z|Deterministic runtime cognition infrastructure for humans and AI agents — the same input yields the same SHA-256 across Python, JavaScript, Dart, Java and Kotlin.|openai/gpt-oss-120b",
