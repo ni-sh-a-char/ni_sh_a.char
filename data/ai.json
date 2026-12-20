@@ -1,10 +1,10 @@
 {
  "ni_sh_a.char": {
-  "sig": "2026-12-18T10:32:28Z|Website for the organization|openai/gpt-oss-120b",
-  "tagline": "Static site that lists org repos with AI‑generated summaries",
-  "what": "ni_sh_a.char is a static website hosted on GitHub Pages that shows every public repository in the ni_sh_a.char organization. It loads a pre‑generated data/repos.json file and makes one unauthenticated GitHub API call to include any new repos. Summaries are created by an LLM in a daily GitHub Actions workflow.",
-  "why": "It gives visitors a quick, readable overview of the organization’s projects without digging through GitHub. AI‑written descriptions explain what each repo does, why it exists, and when to use it. Designed for developers, contributors, and anyone interested in the org’s work.",
-  "when": "Use it when you need an at‑a‑glance catalog of the org’s repositories, especially from a browser or offline snapshot. The site updates automatically each day via the workflow, but still works if the GitHub API is rate‑limited. It is production‑ready and actively maintained.",
+  "sig": "2026-12-19T10:01:30Z|Website for the organization|openai/gpt-oss-120b",
+  "tagline": "Live, AI‑enhanced catalog of the ni_sh_a.char organization",
+  "what": "ni_sh_a.char is a static website hosted on GitHub Pages that lists every public repository in the organisation. It displays AI‑generated summaries describing each project’s purpose, usage, and relevance. The site updates daily via a GitHub Actions workflow that refreshes a JSON data file.",
+  "why": "It helps contributors, collaborators, and visitors quickly understand the organisation’s codebase without digging through each repo. By providing concise, AI‑written overviews, it reduces onboarding friction and keeps documentation up‑to‑date. It is aimed at anyone browsing the org’s projects.",
+  "when": "Use it when you need an overview of the ni_sh_a.char repositories, such as during onboarding or when evaluating tools. The site is production‑ready and automatically stays current, though the underlying code is a simple static stack and may evolve. It works offline with the last generated snapshot if the live API call fails.",
   "stack": [
    "JavaScript",
    "HTML",
@@ -14,13 +14,13 @@
    "LLM"
   ],
   "highlights": [
-   "Static HTML/CSS/JS, no build step",
-   "Daily GitHub Actions regenerates repo data",
-   "AI‑generated project summaries via free LLM",
-   "Falls back to cached data if API rate‑limited or offline"
+   "Zero‑build static site: plain HTML, CSS, and JS",
+   "Daily AI‑generated repo summaries via GitHub Actions",
+   "Live on GitHub Pages, no server required",
+   "Falls back to cached data when offline or rate‑limited"
   ],
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-19T10:01:27.864Z"
+  "at": "2026-12-20T10:08:12.287Z"
  },
  "WebWeaveX": {
   "sig": "2026-08-17T09:39:41Z|Deterministic runtime cognition infrastructure for humans and AI agents — the same input yields the same SHA-256 across Python, JavaScript, Dart, Java and Kotlin.|openai/gpt-oss-120b",
