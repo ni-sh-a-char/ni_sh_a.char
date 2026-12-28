@@ -1,48 +1,49 @@
 {
  "ni_sh_a.char": {
-  "sig": "2026-12-26T10:58:24Z|Website for the organization|openai/gpt-oss-120b",
-  "tagline": "Static site that lists org repos with AI‑written summaries",
-  "what": "A public website hosted on GitHub Pages that shows every public repository in the ni_sh_a.char organization. It renders a pre‑generated data/repos.json file with plain HTML, CSS and JavaScript, then makes a single unauthenticated GitHub API request for any newer repos. The site works offline using the cached snapshot if the API call fails.",
-  "why": "It gives visitors an up‑to‑date, human‑readable overview of the organization’s projects without manual maintenance. AI‑generated summaries explain what each repo does, why it exists, and when to use it, helping both newcomers and contributors quickly understand the codebase.",
-  "when": "Use it whenever you need to browse the org’s repositories or get quick AI‑crafted descriptions. The site is live and continuously refreshed by a daily GitHub Actions workflow, but remains functional as static content even if the API is rate‑limited. It’s ready for production use and can be run locally with a simple static server.",
+  "sig": "2026-12-27T11:09:54Z|Website for the organization|openai/gpt-oss-120b",
+  "tagline": "Static site auto‑listing org repos with AI‑generated summaries",
+  "what": "A static website hosted on GitHub Pages that lists every public repository in the ni_sh_a.char organization. It renders a pre‑generated data/repos.json snapshot and makes a single unauthenticated GitHub API request to include any new repos. Summaries are written daily by an LLM through a GitHub Actions workflow.",
+  "why": "Maintaining a current overview of an organization’s projects is tedious and error‑prone. This site provides visitors and contributors with up‑to‑date, AI‑crafted descriptions of each repo without manual edits. It is aimed at anyone needing a quick, readable catalog of the org’s work.",
+  "when": "Use it whenever you need an at‑a‑glance view of the organization’s public repositories, such as onboarding new contributors or showcasing work. The site is production‑ready on GitHub Pages and updates automatically each day via the workflow. A free LLM API key is required only for the refresh process, not for normal browsing.",
   "stack": [
    "JavaScript",
    "HTML",
    "CSS",
    "GitHub Pages",
    "GitHub Actions",
-   "AI summarization"
+   "LLM API"
   ],
   "highlights": [
-   "No framework or build step – pure static assets",
-   "Daily GitHub Action regenerates repo list with AI summaries",
-   "Falls back to cached data if API rate‑limited or offline",
-   "Filters out internal repos like monsterrr-* and .github automatically"
+   "No framework or build step – pure static files",
+   "Daily GitHub Actions run regenerates data with AI",
+   "AI‑written breakdowns of purpose, usage, and timing",
+   "Falls back to cached data if API rate‑limited or offline"
   ],
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-27T11:09:52.194Z"
+  "at": "2026-12-28T13:05:55.632Z"
  },
  "WebWeaveX": {
-  "sig": "2026-08-17T09:39:41Z|Deterministic runtime cognition infrastructure for humans and AI agents — the same input yields the same SHA-256 across Python, JavaScript, Dart, Java and Kotlin.|openai/gpt-oss-120b",
-  "tagline": "Deterministic cross‑language runtime cognition for humans and AI agents",
-  "what": "WebWeaveX is a deterministic runtime cognition infrastructure that captures live software behavior—DOM events, state machines, and network traffic—as a canonical graph model. It provides native SDKs that generate identical SHA‑256 hashes for the same input across Python, JavaScript/TypeScript, Dart, Java, and Kotlin. The system enables replay, reconstruction, and authenticated session continuation of operational software environments.",
-  "why": "Traditional scrapers and browser‑automation tools are brittle and cannot guarantee reproducible state. WebWeaveX solves this by offering a bit‑for‑bit deterministic representation that can be consumed by both human engineers and autonomous AI agents for auditing, debugging, and automated reasoning. It targets teams building AI‑augmented tooling, security auditors, and developers needing reliable replay of complex web or app sessions.",
-  "when": "Reach for WebWeaveX when you need a reproducible, language‑agnostic view of a running web or app instance—e.g., for AI‑driven analysis, compliance checks, or deterministic testing. The project is actively maintained, with the latest SDK version 3.0.0 released and recent commits as of August 2026. Documentation and architecture diagrams are available on the official site.",
+  "sig": "2026-12-28T10:34:50Z|Deterministic runtime cognition infrastructure for humans and AI agents — the same input yields the same SHA-256 across Python, JavaScript, Dart, Java and Kotlin.|openai/gpt-oss-120b",
+  "tagline": "Deterministic cross-language runtime cognition for humans and AI agents",
+  "what": "WebWeaveX is a runtime cognition infrastructure that captures live software behavior—DOM events, network traffic, and state machines—into a canonical graph‑structured intermediate representation. It provides deterministic, bit‑for‑bit identical hashes for the same input across Python, JavaScript/TypeScript, Dart, Java and Kotlin SDKs (v3.1.1). The platform supports replay, reconstruction and authorized session continuation for both human engineers and autonomous AI agents.",
+  "why": "Traditional scrapers and automation tools are brittle and cannot reliably model dynamic, authenticated applications. WebWeaveX solves this by producing a deterministic, cryptographically‑secured runtime model that AI agents and tooling can reason about, audit, or replay. It targets developers, security auditors, and LLM‑driven automation pipelines that need reproducible state across languages.",
+  "when": "Reach for WebWeaveX when you need reproducible modeling of complex web or app runtimes—for debugging, security auditing, AI‑driven automation, or testing of authenticated flows. The project is actively maintained, with the latest push on 2026‑12‑28 and SDKs at version v3.1.1. Documentation and architecture diagrams are available on the official site.",
   "stack": [
-   "python",
-   "javascript",
-   "dart",
    "deterministic",
-   "ai-agents"
+   "cross-language SDK",
+   "runtime cognition",
+   "graph IR",
+   "replay",
+   "AI integration"
   ],
   "highlights": [
-   "Bit‑for‑bit identical SHA‑256 hashes across all SDKs",
-   "Native SDKs for Python, JS/TS, Dart, Java, Kotlin (v3.0.0)",
-   "Captures live DOM events, network traffic, and state machines",
-   "Authenticated session continuation with deterministic replay"
+   "Bit‑for‑bit deterministic hashes across Python, JS/TS, Dart, Java, Kotlin",
+   "Captures live DOM events, network traffic, and state machines into a graph IR",
+   "Enables replay and bounded reconstruction of authenticated sessions",
+   "Multi‑SDK parity at v3.1.1 with built‑in Kaalka v5 encryption"
   ],
   "model": "openai/gpt-oss-120b",
-  "at": "2026-08-18T06:39:19.605Z"
+  "at": "2026-12-28T13:05:52.610Z"
  },
  "Metacrafters": {
   "sig": "2025-12-25T08:08:25Z|A simple token creating contract|openai/gpt-oss-120b",
